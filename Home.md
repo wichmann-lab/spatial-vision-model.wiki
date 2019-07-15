@@ -13,7 +13,7 @@ The whole model can be run with the early_vision_model functions, which primaril
 
 You can find more on the different possible settings and parameters for the whole function and which ones we used for which part of the article [here](www.google.com).
 
-You can read more on the parts of the model called by early_vision_model [here](www.google.com).
+You can read more on the parts of the model called by early_vision_model [here](https://github.com/wichmann-lab/spatial-vision-model/wiki/Model-structure).
 
 There are a couple of support functions we provide with this toolbox for generating images, estimating thresholds for some simple experiments etc. You can get an overview of them [here](www.google.com).
 
