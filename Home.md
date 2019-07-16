@@ -11,7 +11,7 @@ If you have MATLAB installed, download or clone the GitHub repository (red butto
 ### Overview of the code
 The whole model can be run with the early_vision_model functions, which primarily expect a luminance image in [cd/m^2] as an input and compute an internal representation with spatial frequency and orientation channel activities and an error term for those. 
 
-You can find more on the different possible settings and parameters for the whole function and which ones we used for which part of the article [here](www.google.com).
+You can find more on the different possible settings and parameters for the whole function and which ones we used for which part of the article [here](https://github.com/wichmann-lab/spatial-vision-model/wiki/Model-parameters).
 
 You can read more on the parts of the model called by early_vision_model [here](https://github.com/wichmann-lab/spatial-vision-model/wiki/Model-structure).
 
