@@ -34,3 +34,7 @@ The pars vector contains the following entries:
 * minF   = pars(12):  lowest frequency band
 * maxF   = pars(13):  highest frequency band
 * poolO  = pars(14): bandwidth of the normalization pool in orientation
+
+
+### Models used in the article
+In the article, we used the early_vision_model function with V1Mode = 2 for the main text. V1Mode is the mean normalisation version we mention in the text and appendix figures. In applications the _NoFovea version might be helpful though, as the cut out is probably too strong for most applications, where one might be interested in modeling fovea quality processing everywhere instead.
