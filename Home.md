@@ -15,6 +15,6 @@ You can find more on the different possible settings and parameters for the whol
 
 You can read more on the parts of the model called by early_vision_model [here](https://github.com/wichmann-lab/spatial-vision-model/wiki/Model-structure).
 
-There are a couple of support functions we provide with this toolbox for generating images, estimating thresholds for some simple experiments etc. You can get an overview of them [here](www.google.com).
+There are a couple of support functions we provide with this toolbox for generating images, estimating thresholds for some simple experiments etc. You can get an overview of them [here](https://github.com/wichmann-lab/spatial-vision-model/wiki/Helper-Functions).
 
 Finally, we provide a shortened version of the script we used to make the model illustration for our article as a demo showcasing the steps in the model as illustration.m .
