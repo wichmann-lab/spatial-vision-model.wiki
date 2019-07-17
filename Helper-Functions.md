@@ -34,3 +34,11 @@ This function computes discriminability of a pedestal grating and a signal grati
 * The window given with parameters winSize and window is assumed to be the same for both gratings.
 
 All other parameters are the same as for the model and are passed on.
+
+### calculating thresholds
+Based on the two experiment types we also provide functions to calculate thresholds. These functions vary the contrast in the experiment following a bisection method to find the contrast which yields a certain percent correct. calc_threshold does this for grating_experiment and calc_threshold_image does this for detection_experiment. To do so they add two more inputs: 
+
+* PC : which percentage correct to aim for 
+* tolerance : how close the percent correct should be to the requested value.
+
+All other parameters specify the experiment and the exact model to be run and are passed on unmodified.
